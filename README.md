@@ -6,11 +6,11 @@ This repository contains hands-on practice and learning notebooks focused on Pyt
 The notebooks demonstrate how to create different types of visualizations, understand data patterns, and present data in a clear and meaningful way.
 
 📂 Repository Structure
-text
+```text
 ├── matplotlib.ipynb
 ├── seaborn.ipynb
 └── README.md
-
+```
 📊 Libraries Covered
 1. Matplotlib
 
@@ -55,22 +55,22 @@ Pandas
 
 Install the required Python libraries using pip:
 
-bash
+```bash
 pip install matplotlib seaborn numpy pandas jupyter
-
+```
 🚀 How to Run
 Clone this repository:
-bash
-git clone <your-repository-url>
-
+```bash
+git clone https://github.com/Sunaina4117/Data_Visualization 
+```
 Navigate to the project directory:
-bash
-cd <repository-name>
-
+```bash
+cd Data_Visualization
+```
 Launch Jupyter Notebook:
-bash
+```bash
 jupyter notebook
-
+```
 Open and run:
 matplotlib.ipynb
 seaborn.ipynb
